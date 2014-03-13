@@ -1,4 +1,3 @@
-
     apt-get install postgresql-server-dev-all postgresql-9.1 postgresql-client
 
     sudo su - postgres
@@ -8,3 +7,7 @@
     CREATE DATABASE gokb;
     GRANT ALL PRIVILEGES ON DATABASE gokb to knowint;
 
+Test with
+
+    
+    psql -W -h localhost gokb knowint
