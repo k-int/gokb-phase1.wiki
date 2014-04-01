@@ -1,4 +1,3 @@
-# Refine Client
 Please choose the correct client for your target environment.
 
 ## Live instances
