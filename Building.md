@@ -74,14 +74,20 @@ If everything is set up right then the following will run the app for you on por
 
 ### Webapp
 
-## Deploy
-
-    grails prod war
-
-Will build a depoyable war for you
-
 ### Refine App
 
 ### Webapp
 
 ## Testing
+
+### Continuous Integration via Hudson
+
+Is via hudson.k-int.com with deployment on successful build to gokb.k-int.com/gokb. Build is triggered on commit to the dev integration branch.
+
+# Deploy to Test/Live
+
+Test builds are branched/proposed manually from working dev builds by merging onto the test branch. Once there, clean test wars are created in the standard environment but with the command
+
+    grails prod war
+
+Once accepted, test builds are promoted to release by merging the accepted test branch version onto the release branch and tagging appropriately.
