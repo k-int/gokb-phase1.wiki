@@ -2,7 +2,7 @@ The GOKb Integration controller supports a number of rest endpoints for submitti
 
 # Organisations
 
-Maybe pushed to /gokb/integration/assertJsonLdOrg. This endpoint accepts a HTTP Post containing a JSON-LD encoded organisation record of the form
+May be pushed to /gokb/integration/assertJsonLdOrg. This endpoint accepts a HTTP Post containing a JSON-LD encoded organisation record of the form
 
       {
             "@id": "http://www.lib.ncsu.edu/ld/onld/00000326" ,
