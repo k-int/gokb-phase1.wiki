@@ -14,7 +14,7 @@ These APIs allow software agents to extract data from GOKb. OAI Interfaces provi
 
 # Coreferencing
 
-Documented in app at the /coreferencing page
+Documented in app at the /coreferencing page with more details [[here]]
 
 * [[Integration - Telling GOKb about new or corresponding resources and local identifiers]]
 
