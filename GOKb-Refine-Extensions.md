@@ -1,8 +1,3 @@
-Please choose the correct client for your target environment.
+The new refine module connects to all available instances of GOKb and allows for switching between them. Once you have installed this module it should also auto-update as and when a newer version is available.
 
-## Live instances
-* [Live Kuali](https://github.com/k-int/gokb-phase1/raw/release/refine/built_extensions/gokb_live_kuali.zip)
-
-## Test instances
-* [Test K-Int](https://github.com/k-int/gokb-phase1/raw/release/refine/built_extensions/gokb_test_kint.zip)
-* [Test Kuali](https://github.com/k-int/gokb-phase1/raw/release/refine/built_extensions/gokb_test_kuali.zip)
+To download the latest release please visit https://gokb.kuali.org/gokb/api/downloadUpdate
