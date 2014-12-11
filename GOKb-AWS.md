@@ -1,5 +1,13 @@
 Dealing with AWS LoadBalancer and https -> http redirects...
 
+More recently we use this valve to get the X-Forwarded-For header
+
+    <Valve className="org.apache.catalina.valves.RemoteIpValve"
+               remoteIPHeader="X-Forwarded-For"
+               remoteIPProxiesHeader="X-Forwarded-By"
+               protocolHeader="X-Forwarded-Proto" />
+
+
 There are some well known and documented challenges in getting https terminated by the AWS LB and connecting the http to tomcat. We've decided to front tomcat with NGNIX to work around these. Here is the default ngnix config
 
     user www-data;
