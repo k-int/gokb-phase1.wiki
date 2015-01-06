@@ -1,15 +1,16 @@
 Resource types
 
 - Organisations
--- http://xmlns.com/foaf/0.1/Organization
+    - http://xmlns.com/foaf/0.1/Organization
 - Titles
--- http://www.w3.org/2002/07/owl#Work
+    - http://www.w3.org/2002/07/owl#Work
 - Platforms
--- http://purl.org/dc/dcmitype/Service
+    - http://purl.org/dc/dcmitype/Service
 - Packages
--- http://purl.org/dc/dcmitype/Collection
+    - http://purl.org/dc/dcmitype/Collection
 - TIPPs
--- http://gokb.org/type/#tipp
+    - http://gokb.org/type/#tipp
+
 # Orgs, listing id and name
 
     select ?s ?name where {
