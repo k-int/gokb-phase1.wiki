@@ -50,7 +50,7 @@ Resource types
 
 [Run Query (html)](https://kbplus.k-int.com/sparql?default-graph-uri=&query=select+%3Fs+%3Fp+%3Fo+where+%7B%0D%0A++%3Fs+a+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fdcmitype%2FCollection%3E+.%0D%0A++%3Fs+%3Fp+%3Fo+.%0D%0A%7D%0D%0Aorder+by+desc%28%3Fs%29&format=text%2Fhtml&timeout=0&debug=on)
 
-# All works (Broken atm)
+# All works
 
     select ?s ?p ?o where {
       ?s a <http://www.w3.org/2002/07/owl#Work> .
