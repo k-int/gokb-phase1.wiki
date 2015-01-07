@@ -60,3 +60,13 @@ Resource types
 
 
 [Run Query (html)](https://kbplus.k-int.com/sparql?default-graph-uri=&query=select+%3Fs+%3Fp+%3Fo+where+%7B%0D%0A++%3Fs+a+%3Chttp%3A%2F%2Fwww.w3.org%2F2002%2F07%2Fowl%23Work%3E+.%0D%0A++%3Fs+%3Fp+%3Fo+.%0D%0A%7D%0D%0Aorder+by+desc%28%3Fs%29&format=text%2Fhtml&timeout=0&debug=on)
+
+
+# TIPPs
+
+    select ?s ?name where {
+      ?s a <http://gokb.org/type/#tipp> .
+      ?s <http://www.w3.org/2004/02/skos/core#prefLabel> ?name
+    }
+
+[Run Query (html)](https://kbplus.k-int.com/sparql?default-graph-uri=&query=select+%3Fs+%3Fname+where+%7B%0D%0A++%3Fs+a+%3Chttp%3A%2F%2Fgokb.org%2Ftype%2F%23tipp%3E+.%0D%0A++%3Fs+%3Chttp%3A%2F%2Fwww.w3.org%2F2004%2F02%2Fskos%2Fcore%23prefLabel%3E+%3Fname%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on)
