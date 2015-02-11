@@ -19,6 +19,8 @@
 
 ### Test federated sparql
 
+[[See https://thoughtsasaservice.wordpress.com/2012/05/17/sparql-1-1-and-openlink-virtuoso-first-steps-with-federated-queries/]]
+
     SELECT ?p ?o
     WHERE
     {
