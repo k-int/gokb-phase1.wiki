@@ -12,3 +12,7 @@
     make install
     cp debian/init.d /etc/init.d/virtuoso
     chmod ugo+rx /etc/init.d/virtuoso
+
+## To enable remote query::
+    grant select on "DB.DBA.SPARQL_SINV_2" to “SPARQL”;
+    grant execute on "DB.DBA.SPARQL_SINV_IMP" to "SPARQL";
