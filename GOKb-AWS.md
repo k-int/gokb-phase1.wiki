@@ -7,6 +7,7 @@ More recently we use this valve to get the X-Forwarded-For header
                remoteIPProxiesHeader="X-Forwarded-By"
                protocolHeader="X-Forwarded-Proto" />
 
+N.B. Native apache alternative to this is mod_remoteip.
 
 There are some well known and documented challenges in getting https terminated by the AWS LB and connecting the http to tomcat. We've decided to front tomcat with NGNIX to work around these. Here is the default ngnix config
 
