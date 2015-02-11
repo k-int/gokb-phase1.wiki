@@ -16,3 +16,15 @@
 ## To enable remote query::
     grant select on "DB.DBA.SPARQL_SINV_2" to “SPARQL”;
     grant execute on "DB.DBA.SPARQL_SINV_IMP" to "SPARQL";
+
+### Test federated sparql
+
+    SELECT ?p ?o
+    WHERE
+    {
+     SERVICE <http://DBpedia.org/sparql >
+     { SELECT ?p ?o
+         WHERE { <http://dbpedia.org/resource/Saquarema > ?p ?o . }
+     }
+    }
+
