@@ -4,12 +4,12 @@ To download the latest release please visit https://gokb.kuali.org/gokb/api/down
 
 ### Adding the extension to refine##
 
-To add add gokb extension to refine, either create a link to the extension, or move the extension folder to the following dir: <refine_home>/webapp/extensions/. 
+To add add gokb extension to refine, either create a link to the extension ( `ln -s <target> <link_name>` ), or move the extension folder to the following dir: `<refine_home>/webapp/extensions/`. 
 
 
 ### Providing API Entry ###
 
-The API url is defined at gokb/module/MOD-INF/gokb.properties.
+The API url is defined at `gokb/module/MOD-INF/gokb.properties`.
 A different URL can be provided by passing a parameter at the refine startup script like:
 `./refine -x api.entry="Local,local,<API_URL>"`
 
