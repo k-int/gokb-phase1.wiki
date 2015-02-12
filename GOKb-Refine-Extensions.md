@@ -12,3 +12,17 @@ To add add gokb extension to refine, either create a link to the extension, or m
 The API url is defined at gokb/module/MOD-INF/gokb.properties.
 A different URL can be provided by passing a parameter at the refine startup script like:
 `./refine -x api.entry="Local,local,<API_URL>"`
+
+### Building ###
+
+Building the extension requires some of refine libraries. To successfully build, execute the following 
+   
+     cd <openrefine>/webapp/extensions/gokb/>
+     ant -Drefine.dir="../../../" -Dmain.dir="../../../" -Dbasedir="$(pwd)"
+
+This allows the build to make use of some refine files within the refine directory. Trying to build directly within gokb like 
+
+     cd ../refine/extensions/gokb
+     ant
+
+is going to fail.
