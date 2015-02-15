@@ -78,8 +78,8 @@ Resource types
     SELECT ?p ?o
     WHERE
     {
-     SERVICE <http://DBpedia.org/sparql >
+     SERVICE <http://DBpedia.org/sparql>
     { SELECT ?p ?o
-         WHERE { <http://dbpedia.org/resource/Saquarema > ?p ?o . }
+         WHERE { <http://dbpedia.org/resource/Saquarema> ?p ?o . }
      }
     }
