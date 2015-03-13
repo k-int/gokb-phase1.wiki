@@ -12,7 +12,7 @@ To add add gokb extension to refine, either create a link to the extension ( `ln
 The API url is defined at `gokb/module/MOD-INF/gokb.properties`.
 A different URL can be provided by passing a parameter at the refine startup script like:
 ```sh
-./refine -x api.entry="Local,local,<API_URL>"
+./refine -x api.entry="Local,local,http://localhost:8080/gokb/api/"
 ```
 
 ### Building ###
