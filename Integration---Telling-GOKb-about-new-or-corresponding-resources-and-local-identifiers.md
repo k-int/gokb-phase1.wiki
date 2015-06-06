@@ -1,5 +1,7 @@
 The GOKb Integration controller supports a number of rest endpoints for submitting data.
 
+Please note that The GOKb integration API is protected using HTTP-BASIC authentication over HTTPS. In order to use this API you will need to register an account and request the API role by emailing kmblake@ncsu.edu with details of your use case. Developers are advised to develop and test against the test service http://test-gokb.kuali.org/gokb/
+
 # Organisations
 
 May be pushed to /gokb/integration/assertJsonLdOrg. This endpoint accepts a HTTP Post containing a JSON-LD encoded organisation record of the form
