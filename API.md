@@ -11,6 +11,7 @@ These APIs allow software agents to extract data from GOKb. OAI Interfaces provi
 * [[Other APIs]]
 
 # Data Submission APIs
+* [[Integration APIs: Telling GOKb about new or corresponding resources and local identifiers]]
 
 # Coreferencing
 
