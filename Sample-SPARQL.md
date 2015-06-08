@@ -1,4 +1,8 @@
-Resource types
+# SPARQL Endpoints
+## Test system
+http://test-gokb.kuali.org/sparql
+
+# Resource types
 
 - Organisations
     - http://xmlns.com/foaf/0.1/Organization
