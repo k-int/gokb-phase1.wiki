@@ -38,7 +38,7 @@ The JSON is substantially simpler for platform names, as there is currently no s
         'skos-prefLabel':'Your Platform Name'
     }
 
-* Title Cross-Referencing (And CoReferencing)
+# Title Cross-Referencing (And CoReferencing)
 
 One challenge in GOKb is to record institutional variant identifiers (For example, UK JUSP Title IDs for counter statistics). GOKb provides an API for maintainers of proprietary identifiers to post records (Which must contain at least one shared common identifier) containing their own local IDs. These IDs will be absorbed into the GOKb record and added to the list of identifiers (Publisher data and a number of other properties may also be enriched using this mechanism). 
 
