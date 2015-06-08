@@ -83,3 +83,5 @@ Resource types
          WHERE { <http://dbpedia.org/resource/Saquarema> ?p ?o . }
      }
     }
+
+[Run Query (html)](http://test-gokb.kuali.org/sparql?default-graph-uri=&query=SELECT+%3Fp+%3Fo%0D%0AWHERE%0D%0A%7B%0D%0A+SERVICE+%3Chttp%3A%2F%2FDBpedia.org%2Fsparql%3E%0D%0A%7B+SELECT+%3Fp+%3Fo%0D%0A+++++WHERE+%7B+%3Chttp%3A%2F%2Fdbpedia.org%2Fresource%2FSaquarema%3E+%3Fp+%3Fo+.+%7D%0D%0A+%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on)
