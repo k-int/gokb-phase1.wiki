@@ -17,6 +17,6 @@ These APIs allow software agents to extract data from GOKb. OAI Interfaces provi
 
 Documented in app at the /coreferencing page with more details here [[Co referencing Detail]]
 
-* [[Integration - Telling GOKb about new or corresponding resources and local identifiers]]
+* [[Integration APIs: Telling GOKb about new or corresponding resources and local identifiers]]
 
 See also :: There is a module called [[Sync Client Lib]https://github.com/k-int/gokb-phase1/tree/dev/SyncClientLib] In the core repository which extends the OAI interface with change detection. This can be useful for implementers looking to get title level updates from the service. [[https://kbplus.ac.uk]KB+] GOKb integration is based upon this library extracting GOKb data via OAI.
