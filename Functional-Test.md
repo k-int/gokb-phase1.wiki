@@ -1,0 +1,3 @@
+
+
+    grails test-app -functional
