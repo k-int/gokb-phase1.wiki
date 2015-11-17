@@ -1,13 +1,15 @@
-    apt-get install postgresql-server-dev-all postgresql-9.1 postgresql-client
+at the command line
 
-    sudo su - postgres
-    psql template1
+    sudo su - postgres    
+    createdb GoKBFunctional
 
-    CREATE USER knowint WITH PASSWORD 'knowint';
-    CREATE DATABASE gokb;
-    GRANT ALL PRIVILEGES ON DATABASE gokb to knowint;
+    createuser knowint
 
-Test with
+    psql -u GoKBFunctional
+    alter user knowint password 'knowint';
 
-    
-    psql -W -h localhost gokb knowint
+Check connection with
+
+    psql --host=localhost --username=knowint --password GoKBFunctional
+
+https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2
