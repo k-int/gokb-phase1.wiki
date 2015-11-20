@@ -4,5 +4,5 @@ The new file deposit functionality has been developed primarily with CUFTS in mi
 * Extract the tgz file
 * For each file you wish to upload, script a curl command as follows (Or something similar of your choosing) 
 
-    curl -X PUT -d arg=val -d arg2=val2 http://localhost:8080/gokb/packages/my_package_shortcode
+    curl -X PUT -F content=@doaj "http://localhost:8080/gokb/packages?a=b&b=c"
 
