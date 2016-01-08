@@ -41,4 +41,4 @@ Here the response message echos back the identifier request parameters before re
 
 The service currently accepts xml or json as formats.
 
-Contributors may use the Integration service to tell GOKb about their local identifiers. This is documented here: [[Integration - Telling GOKb about new or corresponding resources and local identifiers]].
+Contributors may use the Integration service to tell GOKb about their local identifiers. This is documented here: [[Integration: Telling GOKb about new or corresponding resources and local identifiers]].
