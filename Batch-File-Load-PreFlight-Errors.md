@@ -1,6 +1,6 @@
 Example of the json document produced by failed preflight checks
 
- [{
+    [{
       	"problemDescription": "New title \"Database : the Journal of Biological Databases and Curation\" matched via its identifiers [[type:issn, value:17580463]] against title with internal ID [71448] but that title string is \"Database\". Radically different titles with the same identifier are usually different titles in the same title history group when the publisher has elected not to discover the correct identifier for a preceeding or succeeding item.",
       	"problemSequence": 0,
       	"matchedTitle": 71448,
