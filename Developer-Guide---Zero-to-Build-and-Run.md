@@ -45,3 +45,7 @@ grails run-app
 ## Default accounts
 
 By default the test setup will create an admin account.
+
+## Loading some test data
+
+Look in /testdata/ebooks at the file ebooks_ingest.sh for a script that will ingest a package of ebook titles into the system via the bulk load interface.
