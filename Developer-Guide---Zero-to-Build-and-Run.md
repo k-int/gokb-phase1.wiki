@@ -6,7 +6,7 @@
 
 # Checking Out
 
-    git clone 
+    git clone git@github.com:k-int/gokb-phase1.git
 
 # Minimum Viable Configuration
 
