@@ -39,3 +39,9 @@ grails test-app
 # Running
 
 grails run-app
+
+# Manual Testing
+
+## Default accounts
+
+By default the test setup will create an admin account.
