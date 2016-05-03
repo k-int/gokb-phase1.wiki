@@ -1,4 +1,7 @@
 # SPARQL Endpoints
+## Live System
+http://gokb.kuali.org/sparql
+
 ## Test system
 http://test-gokb.kuali.org/sparql
 
