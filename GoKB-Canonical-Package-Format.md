@@ -8,8 +8,9 @@
             type:'Journal'
             title:'xxx',
             identifiers:[
-              { namespace:'issn', value:'', uuid:'' },
-              { namespace:'issn', value:'', uuid:'' },
+              { namespace:'issn', value:'1234-5678', checksum:'' },
+              { namespace:'issn', value:'', checksum:'' },
+              { namespace:'eissn', value:'', checksum:'' },
             ]
           }
           platform:{
@@ -21,3 +22,5 @@
 
       ]
     }
+
+Identifier UUID : MD5(namespace + value + title)
