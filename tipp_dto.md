@@ -44,7 +44,7 @@ A number of functions in gokb now require a tipp to be described using external 
 
 # Ingest rules
 
-The primary processing point for this structure is the validateUpsert and upsert methods in org.gokb.cred.TitleInstancePackagePlatform. Ideally moving forward, all tipp processing should be handled by reusing/extending the structure defined above and enhancing this method.
+The primary processing point for this structure is the validateTippDTO and upsert methods in org.gokb.cred.TitleInstancePackagePlatform. Ideally moving forward, all tipp processing should be handled by reusing/extending the structure defined above and enhancing this method.
 
 ## Transaction Control
 
@@ -52,9 +52,9 @@ The upsert method must take it's transaction from the parent context and not cre
 
 ## Validation
 
-TIPP upsert processing must not progress unless validation of the dto completes successfully. It is the callers responsibility to call upsertValidate before calling upsert. Callers may wish to validate an entire package before calling upsert on that package, therefore upsert cannot itself validate. The method
+TIPP upsert processing must not progress unless validation of the dto completes successfully. It is the callers responsibility to call validateTippDTO before calling upsert. Callers may wish to validate an entire package before calling upsert on that package, therefore upsert cannot itself validate. The method
 
-    public static boolean validateUpsert(tipp_dto) 
+    public static boolean validateTippDTO(tipp_dto) 
 
 Should return a boolean if the tipp_dto is valid and false otherwise. If false, the dto should be modified with messages and indications of the problem.
 
