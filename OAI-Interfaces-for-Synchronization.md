@@ -2,15 +2,15 @@
 
 The basic service can be found at the URL /oai of the installed system. For example if the live GOKb system is hosted at [http://gokb.kuali.org/gokb] then the OAI endpoint will be [http://gokb.kuali.org/gokb/oai]. Rendered as HTML this page will give brief links to actual OAI verbs (And should be regarded as the canonical source of information for those consuming the API). Two high level configurations are currently available
 
-* http://gokb.kuali.org/gokb/oai/packages - For packages
-* http://gokb.kuali.org/gokb/oai/titles - For titles
-* http://gokb.kuali.org/gokb/oai/orgs - For orgs
+* https://gokb.openlibraryfoundation.org/gokb/oai/packages - For packages
+* https://gokb.openlibraryfoundation.org/gokb/oai/titles - For titles
+* https://gokb.openlibraryfoundation.org/gokb/oai/orgs - For orgs
 
 The system currently supports two metadata prefixes - oai_dc and gokb example listRecord calls
 
-* [[List packages] http://gokb.kuali.org/gokb/oai/packages?verb=listRecords&metadataPrefix=gokb]
-* [[List Titles] http://gokb.kuali.org/gokb/oai/titles?verb=listRecords&metadataPrefix=gokb]
-* [[List Orgs] http://gokb.kuali.org/gokb/oai/orgs?verb=listRecords&metadataPrefix=gokb]
+* [[List packages] https://gokb.openlibraryfoundation.org/gokb/oai/packages?verb=listRecords&metadataPrefix=gokb]
+* [[List Titles] https://gokb.openlibraryfoundation.org/gokb/oai/titles?verb=listRecords&metadataPrefix=gokb]
+* [[List Orgs] https://gokb.openlibraryfoundation.org/gokb/oai/orgs?verb=listRecords&metadataPrefix=gokb]
 
 getRecord and other OAI verbs are supported, and extensive use is made of resumption tokens. Each configuration returns a different number of records (As packages are large objects, each OAI page returns only three).
 
