@@ -1,6 +1,6 @@
 # OAI
 
-The basic service can be found at the URL /oai of the installed system. For example if the live GOKb system is hosted at [http://gokb.kuali.org/gokb] then the OAI endpoint will be [http://gokb.kuali.org/gokb/oai]. Rendered as HTML this page will give brief links to actual OAI verbs (And should be regarded as the canonical source of information for those consuming the API). Two high level configurations are currently available
+The basic service can be found at the URL /oai of the installed system. For example if the live GOKb system is hosted at [https://gokb.openlibraryfoundation.org/gokb/] then the OAI endpoint will be [https://gokb.openlibraryfoundation.org/gokb/oai]. Rendered as HTML this page will give brief links to actual OAI verbs (And should be regarded as the canonical source of information for those consuming the API). Two high level configurations are currently available
 
 * https://gokb.openlibraryfoundation.org/gokb/oai/packages - For packages
 * https://gokb.openlibraryfoundation.org/gokb/oai/titles - For titles
