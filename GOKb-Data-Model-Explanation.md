@@ -33,5 +33,20 @@ The functional requirements of an ERM require access paths through the data whic
 The need to attack the ternary relationship from three different root problems is a good match for the capabilities of relational engines (We've found PostgreSQL to perform really well, and MySQL to be perfectly adequate for sub million-item setups). 
 
 Converting this model to a document store might not be friction free - the assumptions are relational and atomic in nature, and it's not clear to us how well this approach might just exploit a document store. In particular, queries which SQL makes possible (If not trivially easy) will involve traversing and linking many collections together, or deduplicating large portions of the data structure. YMMV. Worth a note tho is post-relational stores like NEO4J - The Combo approach is a slight fudge of the relational model, but something the newer semantic stores seem to take to heart - given a clean sheet, the team are tempted by the appeal of newer semantic databases like NEO.
+
 ## Examples
+
+This section illustrates some of the basic relations
+
+### Titles in a package
+
+A package is formed of many TIPP objects, and a TIPP is a ternary relation of a Package, Title and Platform. To navigate from Package to Title, the following access path is needed
+
+    <<KBComponent>> Package#1
+      Combo - Type::Package-TIPP, fromComponent=Package#1, toComponent=TIPP#1
+        <<KBComponent>> TIPP#1
+          Combo - Type::Title-TIPP, fromComponent=Title#1, toComponent=TIPP#1
+            <<KBComponent>> Title#1
+
+Obviously, a package consists of MANY tipps, so the lines after the package are repeated for each item in the package. Relational tech makes this perform well in a single operation. Iterating over each item in the package and assembling the data by hand would not perform well.
 
