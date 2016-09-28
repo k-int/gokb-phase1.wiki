@@ -6,7 +6,7 @@ The gokb datamodel is based upon the parts explosion pattern, and in it's simple
 
 [[https://github.com/k-int/gokb-phase1/blob/ebooks_pilot/images/GOKb%20Datamodel%201.png]]
 
-The fundamental unit in the PE model is the component (KBComponent) and the fundamental connectivity is provided by the Combo. A component may be recursively "Exploded" by navigating any of its 1:M combo properties.
+The fundamental unit in the PE model is the component (KBComponent) and the fundamental connectivity is provided by the Combo. A component may be recursively "Exploded" by navigating any of its 1:M combo properties. Combo objects carry a discriminator property so we can label the relationship (EG Title -> Publisher combo might have a type "Title-publisher". Combo relationships are considered to be transitive).
 
 ## Extended Entity - Relational / Object Relational Concepts
 
@@ -28,5 +28,10 @@ A tipp is a ternary relation that joins a Title Instance, a Package and a Platfo
 
 ## Why/How does this datamodel relate to other implementations / datastore technologies
 
+The functional requirements of an ERM require access paths through the data which usually start with each of the three entities that join to create the TIPP. Users want to see what titles are in a package, or on a platform (Package -> TIPP -> Title or Platform -> TIPP -> Title). Sometimes users will ask "Show me all the packages this title is available" (Title -> TIPP -> Package).  ERMs commonly provide 2 core functions : Feeding configuration files to Link resolvers - usually "Packages I have Bought -> Packages -> TIPP -> Title" - gives me a file of everything my link resolver should be able to look up. The other functions relate to back-office issues, and answering questions like "Find me all the titles I am paying for under two different subscriptions". 
+
+The need to attack the ternary relationship from three different root problems is a good match for the capabilities of relational engines (We've found PostgreSQL to perform really well, and MySQL to be perfectly adequate for sub million-item setups). 
+
+Converting this model to a document store might not be friction free - the assumptions are relational and atomic in nature, and it's not clear to us how well this approach might just exploit a document store. In particular, queries which SQL makes possible (If not trivially easy) will involve traversing and linking many collections together, or deduplicating large portions of the data structure. YMMV. Worth a note tho is post-relational stores like NEO4J - The Combo approach is a slight fudge of the relational model, but something the newer semantic stores seem to take to heart - given a clean sheet, the team are tempted by the appeal of newer semantic databases like NEO.
 ## Examples
 
