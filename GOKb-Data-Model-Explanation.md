@@ -24,7 +24,7 @@ Therefore, the choice to exploit the more expressive, slightly slower combo appr
 
 A tipp is a ternary relation that joins a Title Instance, a Package and a Platform. We have a business rule that TIPP objects are immutable - they can be replaced, but not (usually) edited. Later this rule softened to say that the fundamental relations in a TIPP are immutable, but properties can be amended / extended without creating a new TIPP. The concept was borrowed from the [KB+](https://github.com/k-int/KBPlusPrivate) (Originally [KB+](https://github.com/k-int/KBPlus)) datamodel where the arrangement WITHOUT the combo mechanism looks like this:
 
-
+[[https://github.com/k-int/gokb-phase1/blob/ebooks_pilot/images/GOKb%20DM%203.png]]
 
 ## Why/How does this datamodel relate to other implementations / datastore technologies
 
