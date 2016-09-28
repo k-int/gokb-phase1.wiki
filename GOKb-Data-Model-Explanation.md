@@ -10,11 +10,23 @@ The fundamental unit in the PE model is the component (KBComponent) and the fund
 
 ## Extended Entity - Relational / Object Relational Concepts
 
+[[https://github.com/k-int/gokb-phase1/blob/ebooks_pilot/images/GOKb%20DM%202.png]]
+
 GOKb exploits the fundamental underlying Hibernate ORM by subclassing components as needed for specific application types, for example, a component can represent any of a TitleInstance, a Package, a Platform, a TIPP (See later), an Organisation - or many other fundamental system concepts. Class herarchies are generally not used in the data model outside the KBComponent structure, there are some exceptions tho - just watch for the extends <<Superclass>> marker on objects in the domain directory.
 
 ## When does GOKb use a Component vs a normal Object/Table
 
+Good question -- and I'm afraid the answer is it depends. Each case is a judgement call. The Component-Combo pair is extremely expressive, and it allows us to dynamically connect any component to any other component without changing the data model. This flexibility is extremely helpful in a dynamic situation - for example, the datamodel was recently extended to include eBook items. This was achieved with minimum impact because packages are composed fundamentally of components, so adding a component of "eBook" made it easy for collections of titles to include both books and journals. However this flexibility comes at a cost - more complex queries and the need to join through the combo table even when a simple join would have sufficed. --However-- our experience is that with ERM, most properties that you think to be scalar (eg the publisher of a journal) actually turn out to be collections over time - IE what we think of as publisher is really a marker on the current organisation publishing the title, and publishers can change over time. 
+
+Therefore, the choice to exploit the more expressive, slightly slower combo approach is not made lightly, but depending upon the deeper case being modelled. If we think there is even a hint that what we think is a scalar is actually a collection we usually opt for the combo method, unless performance indicates otherwise.
+
 ## Whats a TIPP
+
+A tipp is a ternary relation that joins a Title Instance, a Package and a Platform. We have a business rule that TIPP objects are immutable - they can be replaced, but not (usually) edited. Later this rule softened to say that the fundamental relations in a TIPP are immutable, but properties can be amended / extended without creating a new TIPP. The concept was borrowed from the [KB+](https://github.com/k-int/KBPlusPrivate) (Originally [KB+](https://github.com/k-int/KBPlus)) datamodel where the arrangement WITHOUT the combo mechanism looks like this:
+
+
+
+## Why/How does this datamodel relate to other implementations / datastore technologies
 
 ## Examples
 
