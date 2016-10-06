@@ -14,10 +14,13 @@ Set up a data file called users.sql
        default_page_size,
        r1.rdv_value show_info_icon,
        r2.rdv_value show_quick_view,
-       kbc_name
+       kbc_name,
+       adm_r.authority
     from user left outer join kbcomponent on (org_id = kbc_id)
           left outer join refdata_value as r1 on (show_info_icon_id = r1.rdv_id)
           left outer join refdata_value as r2 on (show_quick_view_id = r2.rdv_id)
+          left outer join user_role as adm_ur on (user.id = adm_ur.user_id)
+          left outer join role as adm_r on ( adm_ur.role_id = adm_r.role_id and adm_r.authority='ROLE_ADMIN')
 
 and run
 
