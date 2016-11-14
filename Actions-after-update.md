@@ -2,7 +2,7 @@ After updating GOKb, there are  a number of procedures that should be followed
 
 # Reset the FT indexes
 
-If it's possible the database has changed (For example, consolidating duplicate titles) you should reset the full text indexes. 
+If it's possible the database has changed (For example, consolidating duplicate titles) you should reset the full text indexes. This is VERY important as without it, the references in global search results will lead to a null pointer exception when clicking on search results.
 
 ## Clear the old FT indexes
 
@@ -37,5 +37,10 @@ Do this by running the reset_es.sh script commonly found in the scripts director
 Log into the app and run Admin -> reset FT indexes
 
 
-# Clear any duplicate ISSN/eISSN values by running Admin -> Housekeeping
+# Clear any duplicate ISSN/eISSN values
 
+Do this by running 
+
+    Admin -> Housekeeping
+
+This is important to remove duplicate identifiers.
