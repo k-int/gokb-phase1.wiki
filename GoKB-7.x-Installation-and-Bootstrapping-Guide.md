@@ -89,6 +89,7 @@ And add the following contents to /usr/share/tomcat8/.grails/gokb-config.groovy
 
 ## Database Configuration
 As root
+
     sudo su - postgres
     psql
     CREATE DATABASE gokb;
@@ -103,9 +104,35 @@ As root
 
 ## Download and install
 
+You can grab war from github or build yourself locally --
+
+    service tomcat8 stop
+    cd /var/lib/tomcat8/webapps
+    wget https://github.com/k-int/gokb-phase1/releases/download/v7.0.24/gokb-7.0.24.war
+    mv gokb-7.0.24.war gokb.war
+    chown tomcat8:tomcat8 gokb.war
+
+Tomcat should autodeploy the war. If you downloaded the war as root, the deployment folder should still be owned by tomcat8:tomcat8
+
 ## Startup
+tomcat can be stopped/started as root with
+
+    service tomcat8 start
+
+or later on
+
+    service tomcat8 restart
 
 ## Validate/Test Installation
+
+Check /var/log/tomcat8/catalina.out for any obvious errors, then check the DB (As root)
+
+    psql -h pghost --password gokb knowint
+        ## Password knowint or your local variant
+    \dt
+        ## You should see gokb tables including title_instance - 
+    \d title_instance
+        ## You should see the table definition for title_instance
 
 # Sync Scripts
 
