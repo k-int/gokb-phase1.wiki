@@ -41,3 +41,42 @@ GOKb 7 has migrated to PostgreSQL. PostgreSQL can be installed directly or via d
 The default app config insulates installers from postgres location by using a domain name of pghost in the config. If you're using a local install, add pghost to /etc/localhost as follows
 
     127.0.0.1 localhost pghost
+
+
+# Configuration
+
+The app relies upon a configuration file. Since we are deploying using systemd, become the tomcat user and create a folder 
+
+    mkdir /usr/share/tomcat8/.grails
+
+And add the following contents to /usr/share/tomcat8/.grails/gokb-config.groovy
+
+    grails.plugins.springsecurity.ui.forgotPassword.emailFrom='Your@Email.Address'
+    grails.plugins.springsecurity.ui.register.emailFrom = 'Your@Email.Address'
+    grails.plugins.springsecurity.ui.forgotPassword.emailSubject = 'GoKB Forgotten Password'
+    gokb.theme='yeti'  // spacelab,cosmo,cyborg,yeti
+    gokb.es.cluster='elasticsearch'
+    serverUrl='https://your.public.domain.name/gokb'
+
+    grails {
+      mail {
+        host = "Email Hostname"
+        port = Email-port
+        username = "Email Username"
+        password = "Email Password"
+        props = ["mail.smtp.auth":"false",
+                 "mail.smtp.socketFactory.port":"465",
+                 "mail.smtp.socketFactory.class":"javax.net.ssl.SSLSocketFactory",
+                 "mail.smtp.socketFactory.fallback":"false"]
+      }
+    }
+
+    searchApi = [
+      'path'        : '/es/',
+      'indices'     : 'gokb',
+      'types'       : 'component',
+      'typingField' : 'componentType',
+      'port'        : 443
+    ]
+
+    // newDash=true
