@@ -174,3 +174,9 @@ And run the update
 
 First time through grape will download all required dependencies, may take a moment... Eventually you should see status messages downloading blocks of orgs data and then a series of 200 OK responses showing that orgs are being loaded.
 
+Check the orgs loaded::
+
+    psql -h pghost --password gokb knowint
+    ## Enter knowint pw
+    select o.kbc_id, c.kbc_name from kbcomponent as c join org as o on c.kbc_id = o.kbc_id;
+
