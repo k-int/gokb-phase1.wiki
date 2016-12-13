@@ -43,6 +43,7 @@ This will also create a tomcat user with a home directory of /usr/share/tomcat8.
 ### Elasticsearch
 
 v7 is tested against ES 2.4.1. As root::
+
     wget https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.4.1/elasticsearch-2.4.1.deb
     dpkg --install ./elasticsearch-2.4.1.deb
 
