@@ -160,6 +160,8 @@ It's probably best to clone the source repository to get the scripts
     
 We assume your purpose in cloning here is to copy the data rather than create a like-for-like duplicate of the gokb server (With users, curatorial groups, etc, etc). The order is important - we suggest Orgs, Titles, Platforms, Packages
 
+## Orgs Data
+
 Get orgs data. Create a config file for orgs upload - edit **./sync-gokb-orgs-cfg.json** and add the following. You may adjust values to match local upload user/pass account.
 
     {
@@ -179,4 +181,18 @@ Check the orgs loaded::
     psql -h pghost --password gokb knowint
     ## Enter knowint pw
     select o.kbc_id, c.kbc_name from kbcomponent as c join org as o on c.kbc_id = o.kbc_id;
+
+## Title Data
+
+Get titles data. Create a config file for titles upload - edit **./sync-gokb-titles-cfg.json** and add the following. You may adjust values to match local upload user/pass account.
+
+    {
+        "uploadUser":"admin",
+        "uploadPass":"admin",
+        "resumptionToken":null
+    }
+
+And run the update
+
+    groovy ./sync_gokb_titles.groovy
 
