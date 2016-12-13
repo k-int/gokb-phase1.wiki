@@ -30,6 +30,14 @@ https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-8-
 
     apt-get install tomcat8
 
+We add a setenv.sh file in /usr/share/tomcat8/bin/setenv.sh
+
+    #!/bin/sh
+    export JAVA_HOME="/usr/lib/jvm/java-8-oracle"
+    export JRE_HOME="/usr/lib/jvm/java-8-oracle"
+    export JAVA_OPTS="$JAVA_OPTS -Djava.awt.headless=true -server -Xms768m -Xmx3g -Dfile.encoding=UTF-8 -Dusrsetenv=1 -noverify "
+    export CLASSPATH="$CLASSPATH:$JAVA_HOME/lib/tools.jar"
+
 This will also create a tomcat user with a home directory of /usr/share/tomcat8. This is important as the app will need a ~/.grails/gokb-config.groovy file.
 
 ### Elasticsearch
