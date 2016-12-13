@@ -158,9 +158,9 @@ It's probably best to clone the source repository to get the scripts
     git checkout ebooks-pilot
     cd scripts
     
-We assume your purpose in cloning here is to copy the data rather than create a like-for-like duplicate of the gokb server (With users, curatorial groups, etc, etc). The order is important - we suggest Orgs, Titles, Packages
+We assume your purpose in cloning here is to copy the data rather than create a like-for-like duplicate of the gokb server (With users, curatorial groups, etc, etc). The order is important - we suggest Orgs, Titles, Platforms, Packages
 
-Get orgs data. Create a config file for orgs upload - edit *./sync-gokb-orgs-cfg.json* and add the following. You may adjust values to match local upload user/pass account.
+Get orgs data. Create a config file for orgs upload - edit **./sync-gokb-orgs-cfg.json** and add the following. You may adjust values to match local upload user/pass account.
 
     {
         "uploadUser":"admin",
@@ -172,5 +172,5 @@ And run the update
 
     groovy ./sync_gokb_orgs.groovy
 
-First time through grape will download all required dependencies, may take a moment...
+First time through grape will download all required dependencies, may take a moment... Eventually you should see status messages downloading blocks of orgs data and then a series of 200 OK responses showing that orgs are being loaded.
 
