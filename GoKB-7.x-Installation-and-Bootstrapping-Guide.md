@@ -32,6 +32,12 @@ https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-8-
 
 This will also create a tomcat user with a home directory of /usr/share/tomcat8. This is important as the app will need a ~/.grails/gokb-config.groovy file.
 
+### Elasticsearch
+
+v7 is tested against ES 2.4.1. As root::
+    wget https://download.elastic.co/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.4.1/elasticsearch-2.4.1.deb
+    dpkg --install ./elasticsearch-2.4.1.deb
+
 ### PostgreSQL
 
 GOKb 7 has migrated to PostgreSQL. PostgreSQL can be installed directly or via docker. This document uses a local install.
@@ -80,3 +86,27 @@ And add the following contents to /usr/share/tomcat8/.grails/gokb-config.groovy
     ]
 
     // newDash=true
+
+## Database Configuration
+As root
+    sudo su - postgres
+    psql
+    CREATE DATABASE gokb;
+    CREATE USER knowint WITH PASSWORD 'knowint';
+    GRANT ALL PRIVILEGES ON DATABASE gokb to knowint;
+    \q
+
+(These values match the default values in the war file [prod] configuration)
+
+    
+# Application Install
+
+## Download and install
+
+## Startup
+
+## Validate/Test Installation
+
+# Sync Scripts
+
+It's probably best to clone the source repository to get the scripts
