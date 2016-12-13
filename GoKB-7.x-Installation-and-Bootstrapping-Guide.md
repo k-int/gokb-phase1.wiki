@@ -21,6 +21,7 @@ gokb needs java 8. The Webupd8 team provide  a ppa: https://launchpad.net/~webup
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
     apt-get install oracle-java8-installer
+    ## Accept the license agreement screen
 
 ### Tomcat
 
