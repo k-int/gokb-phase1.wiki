@@ -92,3 +92,11 @@ test-gokb.openlibraryfoundation.org/sparql
     }
 
 [Run Query on test system (html)](http://gokb.openlibraryfoundation.org/sparql?default-graph-uri=&query=SELECT+%3Fp+%3Fo%0D%0AWHERE%0D%0A%7B%0D%0A+SERVICE+%3Chttp%3A%2F%2FDBpedia.org%2Fsparql%3E%0D%0A%7B+SELECT+%3Fp+%3Fo%0D%0A+++++WHERE+%7B+%3Chttp%3A%2F%2Fdbpedia.org%2Fresource%2FSaquarema%3E+%3Fp+%3Fo+.+%7D%0D%0A+%7D%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on)
+
+# prefLables like a string
+
+    select ?o ?v
+    where {
+      ?o <http://www.w3.org/2004/02/skos/core#prefLabel> ?v .
+      FILTER regex( ?o, ".*ourna.*", "i" ) .
+    }
