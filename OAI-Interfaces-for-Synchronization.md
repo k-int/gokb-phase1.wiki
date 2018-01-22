@@ -6,11 +6,11 @@ The basic service can be found at the URL /oai of the installed system. For exam
 * https://gokb.openlibraryfoundation.org/gokb/oai/titles - For titles
 * https://gokb.openlibraryfoundation.org/gokb/oai/orgs - For orgs
 
-The system currently supports two metadata prefixes - oai_dc and gokb example listRecord calls
+The system currently supports two metadata prefixes - oai_dc and gokb. example listRecord calls are:
 
-* [[List packages] https://gokb.openlibraryfoundation.org/gokb/oai/packages?verb=listRecords&metadataPrefix=gokb]
-* [[List Titles] https://gokb.openlibraryfoundation.org/gokb/oai/titles?verb=listRecords&metadataPrefix=gokb]
-* [[List Orgs] https://gokb.openlibraryfoundation.org/gokb/oai/orgs?verb=listRecords&metadataPrefix=gokb]
+* [List packages](https://gokb.openlibraryfoundation.org/gokb/oai/packages?verb=listRecords&metadataPrefix=gokb)
+* [List Titles](https://gokb.openlibraryfoundation.org/gokb/oai/titles?verb=listRecords&metadataPrefix=gokb)
+* [List Orgs](https://gokb.openlibraryfoundation.org/gokb/oai/orgs?verb=listRecords&metadataPrefix=gokb)
 
 getRecord and other OAI verbs are supported, and extensive use is made of resumption tokens. Each configuration returns a different number of records (As packages are large objects, each OAI page returns only three).
 
